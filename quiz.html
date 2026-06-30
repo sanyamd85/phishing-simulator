@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cybersecurity Quiz</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+<h2>🛡 CyberShield</h2>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="email.html">Simulation</a></li>
+<li><a href="quiz.html">Quiz</a></li>
+<li><a href="tips.html">Tips</a></li>
+</ul>
+</nav>
+
+<div class="container">
+
+<h1>🛡 Phishing Awareness Quiz</h1>
+
+<div class="card">
+
+<h2>1. Which URL is suspicious?</h2>
+
+<label><input type="radio" name="q1" value="0"> amazon.com</label>
+<label><input type="radio" name="q1" value="1"> amaz0n-login.net</label>
+<label><input type="radio" name="q1" value="0"> google.com</label>
+
+<h2>2. Which email looks suspicious?</h2>
+
+<label><input type="radio" name="q2" value="1"> support@paypa1.com</label>
+<label><input type="radio" name="q2" value="0"> support@paypal.com</label>
+
+<h2>3. What should you verify before entering passwords?</h2>
+
+<label><input type="radio" name="q3" value="1"> Website URL</label>
+<label><input type="radio" name="q3" value="0"> Screen brightness</label>
+
+<h2>4. What adds extra security?</h2>
+
+<label><input type="radio" name="q4" value="1"> Two-factor authentication</label>
+<label><input type="radio" name="q4" value="0"> Restarting computer</label>
+
+<h2>5. Should you open attachments from unknown senders?</h2>
+
+<label><input type="radio" name="q5" value="0"> Yes</label>
+<label><input type="radio" name="q5" value="1"> No</label>
+
+<br><br>
+
+<button onclick="calculateScore()">
+Submit Quiz
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+function calculateScore(){
+
+let score=0;
+
+for(let i=1;i<=5;i++){
+
+let answer=document.querySelector(`input[name="q${i}"]:checked`);
+
+if(answer){
+score += Number(answer.value);
+}
+
+}
+
+localStorage.setItem("score",score);
+
+window.location.href="tips.html";
+
+}
+
+</script>
+
+</body>
+</html>

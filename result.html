@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simulation Completed</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <h2>🛡 CyberShield</h2>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="email.html">Simulation</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="tips.html">Tips</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+
+    <div class="card">
+
+        <h1>🎉 Congratulations!</h1>
+
+        <h2>You Successfully Completed the Phishing Awareness Simulator</h2>
+
+        <br>
+
+        <h2 id="score"></h2>
+
+        <br>
+
+        <h2 id="rating"></h2>
+
+        <br>
+
+        <p>
+            You have learned how to identify phishing emails,
+            fake login pages, suspicious links, and best cybersecurity practices.
+        </p>
+
+        <br>
+
+        <a href="index.html">
+            <button>
+                🔄 Restart Simulation
+            </button>
+        </a>
+
+    </div>
+
+</div>
+
+<footer>
+
+<hr>
+
+<br>
+
+<p>© 2026 CyberShield Awareness Simulator</p>
+
+
+
+</footer>
+
+<script>
+
+let score = localStorage.getItem("score");
+
+document.getElementById("score").innerHTML =
+"🏆 Your Score: " + score + "/5";
+
+if(score==5){
+
+document.getElementById("rating").innerHTML =
+"⭐⭐⭐⭐⭐<br>Expert Awareness Level";
+
+}
+else if(score>=3){
+
+document.getElementById("rating").innerHTML =
+"⭐⭐⭐⭐<br>Intermediate Awareness Level";
+
+}
+else{
+
+document.getElementById("rating").innerHTML =
+"⭐⭐⭐<br>Beginner Awareness Level";
+
+}
+
+</script>
+
+</body>
+</html>

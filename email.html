@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Simulation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+    <h2>🛡 CyberShield</h2>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="email.html">Simulation</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="tips.html">Tips</a></li>
+    </ul>
+</nav>
+
+<div class="container">
+
+    <h1>📧 Email Simulation</h1>
+
+    <div class="card">
+
+        <h2>New Email Received</h2>
+
+        <p><strong>From:</strong> support@paypa1.com</p>
+
+        <p><strong>Subject:</strong> Urgent! Verify your account immediately!</p>
+
+        <p>
+            Dear User,<br><br>
+
+            Your account will be suspended within 24 hours.
+            Please click the link below and verify your account immediately.
+        </p>
+
+    </div>
+
+    <h2>Is this email legitimate?</h2>
+
+    <button onclick="wrongAnswer()">
+        ✔ Legitimate
+    </button>
+
+    <button onclick="correctAnswer()">
+        ⚠ Phishing
+    </button>
+
+    <br><br>
+
+    <a href="login.html">
+        <button>
+            Next →
+        </button>
+    </a>
+
+</div>
+
+<script>
+
+function correctAnswer(){
+
+alert(
+"Correct!\n\nWarning Signs:\n\n✓ Fake domain name\n✓ Sense of urgency\n✓ Suspicious email sender"
+);
+
+}
+
+function wrongAnswer(){
+
+alert(
+"Incorrect!\n\nThis is a phishing email.\n\nAlways verify sender addresses and avoid urgent requests."
+);
+
+}
+
+</script>
+<footer>
+
+<hr>
+
+<br>
+
+<p>
+© 2026 CyberShield Awareness Simulator
+</p>
+
+<p>
+
+</p>
+
+</footer>
+</body>
+</html>
